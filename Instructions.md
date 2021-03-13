@@ -16,11 +16,11 @@ To make this process simpler, you can use the Satiator Rings Config tool which r
 
 # Controls
 
-Direction Pad - Navigate Menus
-A / C buttons - Confirm Buttons
-B button      - Go backwards / Cancel
-Start button  - Brings up the menu
-X button      - Change game list filter between standard / favourites and recent play history
-Y button      - Add item to favourites from the game list. On Favourites or recent history, this button will delete the item.
-Z button      - Change game list view from text only or include images.
-L / R buttons - Fast scroll lists 
+* Direction Pad - Navigate Menus
+* A / C buttons - Confirm Buttons
+* B button      - Go backwards / Cancel
+* Start button  - Brings up the menu
+* X button      - Change game list filter between standard / favourites and recent play history
+* Y button      - Add item to favourites from the game list. On Favourites or recent history, this button will delete the item.
+* Z button      - Change game list view from text only or include images.
+* L / R buttons - Fast scroll lists 
