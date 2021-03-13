@@ -1,7 +1,10 @@
 # SD Card Setup
 
 Your SD card should be setup with official menu.bin on the root of your SD card.
-Your games can be organised in any way you like but for best performance it is best to organise each game in a separate folder.
+Your games can be organised in any way you like but for best performance it is best to organise each game in a separate folder. You can follow the instructions from the official menu website before using Satiator Rings.
+
+[https://wiki.satiator.net/getting_started](https://wiki.satiator.net/getting_started)
+
 Satiator Rings determines the images for your games by reading an ID tag from the folder name in the format of [ID] where ID is a number from 0 to 9999.
 It then looks in the BOX folders on the CD to find the TGA images for your boxarts. BOX folders have a maximum of 100 images per folder, therefore ID numbers over 100 will be split into different folders 
 
