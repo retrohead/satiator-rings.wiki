@@ -7,10 +7,10 @@ It then looks in the BOX folders on the CD to find the TGA images for your boxar
 
 e.g. 
 
-[0-99] = BOX (0.TGA to 99.TGA)
-[100-199] = BOX1 (0.TGA to 99.TGA)
-[200-299] = BOX2 (0.TGA to 99.TGA)
-etc...
+* [0-99] = BOX (0.TGA to 99.TGA)
+* [100-199] = BOX1 (0.TGA to 99.TGA)
+* [200-299] = BOX2 (0.TGA to 99.TGA)
+* etc...
 
 To make this process simpler, you can use the Satiator Rings Config tool which renames the folders, converts images into the correct format and size and places the TGA files in the correct location in the iso.
 
