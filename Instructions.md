@@ -7,6 +7,10 @@ Your games can be organised in any way you like but for best performance it is b
 
 Satiator Rings determines the images for your games by reading a BOX.TGA file from selected directory. If it doesn't exist you will see the default boxart image.
 
+TGA format should be 8bit uncompressed.
+Japanese boxes should be 80 x 80 px
+USA and PAL boxes should be 60 x 100px
+
 To make this process simpler, you can use the Satiator Rings Config tool which converts images into the correct format and size and places the TGA files in the correct location on your SD card.
 
 # Controls
