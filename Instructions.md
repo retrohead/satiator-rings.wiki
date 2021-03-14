@@ -5,17 +5,9 @@ Your games can be organised in any way you like but for best performance it is b
 
 [https://wiki.satiator.net/getting_started](https://wiki.satiator.net/getting_started)
 
-Satiator Rings determines the images for your games by reading an ID tag from the folder name in the format of [ID] where ID is a number from 0 to 9999.
-It then looks in the BOX folders on the CD to find the TGA images for your boxarts. BOX folders have a maximum of 100 images per folder, therefore ID numbers over 100 will be split into different folders 
+Satiator Rings determines the images for your games by reading a BOX.TGA file from selected directory. If it doesn't exist you will see the default boxart image.
 
-e.g. 
-
-* [0-99] = BOX (0.TGA to 99.TGA)
-* [100-199] = BOX1 (0.TGA to 99.TGA)
-* [200-299] = BOX2 (0.TGA to 99.TGA)
-* etc...
-
-To make this process simpler, you can use the Satiator Rings Config tool which renames the folders, converts images into the correct format and size and places the TGA files in the correct location in the iso.
+To make this process simpler, you can use the Satiator Rings Config tool which converts images into the correct format and size and places the TGA files in the correct location on your SD card.
 
 # Controls
 
