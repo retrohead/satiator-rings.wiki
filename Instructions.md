@@ -5,7 +5,7 @@ Your games can be organised in any way you like but for best performance it is b
 
 [https://wiki.satiator.net/getting_started](https://wiki.satiator.net/getting_started)
 
-Satiator Rings determines the images for your games by reading a BOX.TGA file from selected directory. If it doesn't exist you will see the default boxart image.
+Satiator Rings determines the images for your games by reading a BOX.TGA file from the selected directory. If it doesn't exist you will see the default boxart image.
 
 # Image Format
 
@@ -13,7 +13,7 @@ Satiator Rings determines the images for your games by reading a BOX.TGA file fr
 * Japanese boxes should be 80 x 80 px.
 * USA and PAL boxes should be 60 x 100px.
 
-To make this process simpler, you can use the Satiator Rings Config tool which converts images into the correct format and size and places the TGA files in the correct location on your SD card.
+To make this process simpler, you can use the [Satiator Rings Config Tool](https://github.com/retrohead/satiator-rings-config/releases) which converts images into the correct format and size and places the TGA files in the correct location on your SD card.
 
 # Controls
 
