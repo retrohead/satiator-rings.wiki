@@ -30,9 +30,11 @@ To make this process simpler, you can use the [Satiator Rings Config Tool](https
 
 Themes are located in the /satiator-rings/themes directory each in their own folders. The name of the theme is determined by the folder name.
 
-Themes consist of 2 main elements:
+Themes consist of 4 main elements:
 
-* A series of .TGA files which are the graphics used for the headings at the top of the screen on the menus.
+* A RINGS.TGA file which contains the Satiator Rings Logo shown at the top right of all menus. (128px * 16px)
+* A series of .TGA files which are the graphics used for the headings at the top of the screen on the menus. (128px * 16px)
+* A CORNER.TGA file used for the box corners, this will be used more in later versions. (8px * 8px)
 * A theme.ini file which contains the colours used in the theme in RGB format (0-255)
 
 Example theme.ini
