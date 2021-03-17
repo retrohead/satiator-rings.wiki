@@ -9,7 +9,7 @@ Satiator Rings determines the images for your games by reading a BOX.TGA file fr
 
 # Image Format
 
-* Images should be TGA format and should be 8bit uncompressed.
+* Images should be TGA format and should be 8bit uncompressed RGB.
 * Japanese boxes should be 80 x 80 px.
 * USA and PAL boxes should be 60 x 100px.
 
