@@ -1,3 +1,5 @@
+![Satiator Rings](http://files-ds-scene.net/retrohead/satiator/logo.png)
+
 # SD Card Setup
 
 Your SD card should be setup with official menu.bin on the root of your SD card.
@@ -48,3 +50,4 @@ Example theme.ini
 RGB colour numbers can be found using the color picker here:
 
 https://www.w3schools.com/colors/colors_picker.asp
+![Example](http://files-ds-scene.net/retrohead/satiator/images/rgb.png)
