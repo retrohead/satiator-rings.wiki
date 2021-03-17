@@ -37,8 +37,8 @@ Themes consist of 2 main elements:
 
 Example theme.ini
 
-`[START]
-font=255,0,0
-bg=255,0,0
-selector=251,221,221
-[END]`
+`[START]`  
+`font=255,0,0`  
+`bg=255,0,0`  
+`selector=251,221,221`  
+`[END]`  
