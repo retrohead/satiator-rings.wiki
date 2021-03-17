@@ -44,3 +44,7 @@ Example theme.ini
 `bg=255,0,0`  
 `selector=251,221,221`  
 `[END]`  
+
+RGB colour numbers can be found using the color picker here:
+
+https://www.w3schools.com/colors/colors_picker.asp
