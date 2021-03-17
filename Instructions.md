@@ -41,6 +41,9 @@ Themes consist of 4 main elements:
 
 Example theme.ini
 
+***IMPORTANT***
+**Make sure you do not add any additional white space between the commas or at the end of the line**
+
 `[START]`  
 `font=255,0,0`  
 `bg=255,0,0`  
