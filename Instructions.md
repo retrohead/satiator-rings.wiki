@@ -25,3 +25,20 @@ To make this process simpler, you can use the [Satiator Rings Config Tool](https
 * Y button      - Add item to favourites from the game list. On Favourites or recent history, this button will delete the item.
 * Z button      - Change game list view from text only or include images. Hold down during the splash screen to immediately boot the last played game.
 * L / R buttons - Fast scroll lists 
+
+# Themes
+
+Themes are located in the /satiator-rings/themes directory each in their own folders. The name of the theme is determined by the folder name.
+
+Themes consist of 2 main elements:
+
+* A series of .TGA files which are the graphics used for the headings at the top of the screen on the menus.
+* A theme.ini file which contains the colours used in the theme in RGB format (0-255)
+
+Example theme.ini
+
+`[START]
+font=255,0,0
+bg=255,0,0
+selector=251,221,221
+[END]`
