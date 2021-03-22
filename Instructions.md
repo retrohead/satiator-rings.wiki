@@ -2,7 +2,8 @@
 
 # SD Card Setup
 
-Your SD card should be setup with official menu.bin on the root of your SD card. If you would like you autoboot into Satiator Rings then there is a method to do this using the [satiator-rings-arpatch](https://github.com/retrohead/satiator-rings-arpatch/releases/tag/1.0)
+Your SD card should be setup with official menu.bin on the root of your SD card. If you would like you autoboot into Satiator Rings then there is a method to do this using the [satiator-rings-arpatch](https://github.com/retrohead/satiator-rings-arpatch/releases/tag/1.0).
+
 Your games can be organised in any way you like but for best performance you should organise each game in a separate folder. You can follow the instructions from the official menu website before using Satiator Rings.
 
 [https://wiki.satiator.net/getting_started](https://wiki.satiator.net/getting_started)
