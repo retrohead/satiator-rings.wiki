@@ -31,7 +31,7 @@ To make this process simpler, you can use the [Satiator Rings Config Tool](https
 
 # Themes
 
-Themes are located in the /satiator-rings/themes directory each in their own folders. The name of the theme is determined by the folder name.
+Themes are located in the /satiator-rings/themes directory each in their own folders. The name of the theme is determined by the folder name. There is a theme editor in the Satiator Rings Config tool which can be used to make creating new themes easier.
 
 Themes consist of 4 main elements:
 
