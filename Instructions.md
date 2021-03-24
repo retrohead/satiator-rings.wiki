@@ -2,7 +2,7 @@
 
 # SD Card Setup
 
-Your SD card should be setup with official menu.bin on the root of your SD card. If you would like you autoboot into Satiator Rings then there is a method to do this using the [satiator-rings-arpatch](https://github.com/retrohead/satiator-rings-arpatch/releases/tag/1.0).
+Your SD card should be setup with official menu.bin on the root of your SD card. If you would like to autoboot into Satiator Rings then there is a method to do this using the [satiator-rings-arpatch](https://github.com/retrohead/satiator-rings-arpatch/releases/tag/1.0).
 
 Your games can be organised in any way you like but for best performance you should organise each game in a separate folder. You can follow the instructions from the official menu website before using Satiator Rings.
 
@@ -33,11 +33,12 @@ To make this process simpler, you can use the [Satiator Rings Config Tool](https
 
 Themes are located in the /satiator-rings/themes directory each in their own folders. The name of the theme is determined by the folder name. There is a theme editor in the Satiator Rings Config tool which can be used to make creating new themes easier.
 
-Themes consist of 4 main elements:
+Themes consist of 5 main elements:
 
 * A RINGS.TGA file which contains the Satiator Rings Logo shown at the top right of all menus. (128px * 16px)
 * A series of .TGA files which are the graphics used for the headings at the top of the screen on the menus. (128px * 16px)
-* A CORNER.TGA file used for the box corners, this will be used more in later versions. (8px * 8px)
+* A CORNER.TGA file used for the box corners. (8px * 8px)
+* A SHDW.TGA which is used for the thumbnail shadow (80px * 8px)
 * A theme.ini file which contains the colours used in the theme in RGB format (0-255)
 
 Example theme.ini
@@ -49,6 +50,7 @@ Example theme.ini
 `font=255,0,0`  
 `bg=255,0,0`  
 `selector=251,221,221`  
+`boxbg=255,255,255`  
 `[END]`  
 
 RGB colour numbers can be found using the color picker here:
