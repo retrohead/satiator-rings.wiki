@@ -2,7 +2,7 @@
 
 # SD Card Setup
 
-Your SD card should be setup with official menu.bin on the root of your SD card. If you would like to autoboot into Satiator Rings then the iso should be installed as autoboot.iso on the root of your SD card and you should use at least v65 of the official menu. There is a method to reset the menu using A+B+C+Start but you currently need to do this using the [satiator-rings-arpatch](https://github.com/retrohead/satiator-rings-arpatch/releases/tag/2.0).
+Your SD card should be setup with official menu.bin on the root of your SD card. If you would like to autoboot into Satiator Rings then the iso should be installed as autoboot.iso on the root of your SD card and you should use at least v65 of the official menu. There is a method to reset back to Satiator Rings after launching a game using A+B+C+Start but you currently need to do this using the [satiator-rings-arpatch](https://github.com/retrohead/satiator-rings-arpatch/releases/tag/2.0) installed on an Action Replay device.
 
 Your games can be organised in any way you like but for best performance you should organise each game in a separate folder. You can follow the instructions from the official menu website before using Satiator Rings.
 
